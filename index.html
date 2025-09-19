@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minecraft Tienda</title>
+  <style>
+    /* Scroll suave */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    nav {
+      background-color: rgb(49, 49, 49);
+      padding: 20px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 0;
+      padding: 0;
+      width: 100%;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      font-size: 20px;   
+      font-weight: bold;
+      font-family: consolas;
+    }
+
+    nav a:hover {
+      background-color: green;
+      color: white;
+    }
+
+    nav img {
+      display: block;
+    }
+
+    .Contenido {
+      background-color: rgb(38, 39, 38);
+    }
+
+    .Contenido h1, .Contenido h3 {
+      color: white;
+      font-family: consolas;
+      align-items: center;
+      display: flex;
+    }
+
+    #home {
+      display: flex;
+      justify-content: space-between; 
+      gap: 20px;
+      margin-bottom: 30px;
+      padding: 20px;
+    }
+
+    #home .texto {
+      flex: 1;
+    }
+
+    #home .imagenes {
+      display: flex;
+      gap: 10px;
+    }
+
+    #home .imagenes img {
+      width: 120px;
+      border: 2px solid transparent;
+    }
+
+    .Contenido2 h1 {
+      color: white;
+      font-family: consolas;
+      align-items: center;
+      display: flex;
+      font-size: 50px;
+      justify-content: center;
+    }
+
+    .Contenido2 h3 {
+      color: green;
+      font-family: consolas;
+      align-items: center;
+      display: flex;
+      justify-content: center;
+      font-size: 25px;
+    }
+
+    .Tienda {
+      display: flex;
+      justify-content: space-evenly;
+      align-items: flex-start;
+      background-color: rgb(38, 39, 38);
+      padding: 20px;
+      flex-wrap: wrap; 
+    }
+
+    .Tienda .item {
+      text-align: center;
+      max-width: 250px;
+      margin: 10px;
+    }
+
+    .Tienda img {
+      width: 250px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .Tienda h1 {
+      color: white;
+      font-family: consolas;
+      font-size: 22px;
+      margin: 10px 0 5px;
+    }
+
+    .Tienda h3 {
+      color: rgb(97, 97, 97);
+      font-family: consolas;
+      font-size: 16px;
+      margin: 0;
+    }
+
+    .Contenido4 {
+      background-color: rgb(38, 39, 38);
+      padding: 40px; 
+      text-align: center; 
+    }
+
+    .Contenido4 h1 {
+      color: white;
+      font-family: consolas;
+      display: flex;
+      justify-content: center;
+      font-size: 50px;
+    }
+
+    .Contenido4 video {
+      border: 50px solid rgb(83, 83, 83);
+      border-radius: 10px;
+      margin: 50px auto; 
+      display: block; 
+    }
+    .Contenido5 h1 {
+      color: white;
+      font-family: consolas;
+      align-items: center;
+      display: flex;
+      font-size: 50px;
+      justify-content: center;
+    }
+
+    .Contenido5 h3 {
+      color: green;
+      font-family: consolas;
+      align-items: center;
+      display: flex;
+      justify-content: center;
+      font-size: 25px;
+    }
+    footer{
+      background-color: rgb(83, 83, 83);
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><img src="https://www.freepnglogos.com/uploads/minecraft-logo-8.png" width="150" alt="Minecraft Logo"></li>
+        <li><a href="#home">Inicio</a></li>
+        <li><a href="#Juegos">Juegos</a></li>
+        <li><a href="#Tienda">Tienda</a></li>
+        <li><a href="#Noticias">Noticias</a></li>
+        <li><a href="#Soporte">Soporte Técnico</a></li>
+        <li><a href="#Busqueda">Busqueda</a></li>
+        <li><a href="#Cuenta">Cuenta</a></li>
+        <li><img src="https://th.bing.com/th/id/R.931fc9c8b668df5bb309d11f838ad6e0?rik=USMS3C7LtBYfRg&pid=ImgRaw&r=0" width="100" alt="Logo Comprar"></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="Imagen fondo">
+    <img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/MCEDU_Reed_Smart_AI_Detective_DotNet_Homepage_Promo_1920x1080.png" width="1500" alt="Img Contenido1">
+  </div>
+
+  <div class="Contenido">
+    <section id="home">
+      <div class="texto">
+        <h1>Reed Smart: Detective de IA</h1>
+        <h3>Únete al detective Reed Smart para investigar los curiosos casos de uso incorrecto de la IA en este misterio de Minecraft Education. ¿Listo para resolver el caso?</h3>
+      </div>
+      <div class="imagenes">
+        <img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/MCEDU_Reed_Smart_AI_Detective_DotNet_Homepage_Promo_220x97.png" alt="Img Contenido1">
+        <img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/Homepage_Hero-A-Thumbnail-0_MCL-Fall-25_220x97_01.jpg" alt="Img Contenido2">
+        <img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/Minecraft_TripleBundle_NetHomepage_220x97.jpg" alt="Img Contenido3">
+        <img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/Homepage_Thumbnail_Realms_220x97_01.jpg" alt="Img Contenido4">
+      </div>
+    </section>
+
+    <div class="Contenido2">
+      <section id="Juegos">
+        <div class="text">
+          <h1>Descubre nuestros juegos</h1>
+          <h3>Consigue los 3 juegos Minecraft con el Triple Bundle ></h3>
+        </div>
+      </section>
+    </div>
+
+    <div class="Tienda" id="Tienda">
+      <div class="item">
+        <img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/Homepage_Discover-our-games_MC-Vanilla-KeyArt_864x864.jpg" alt="Imagen 1">
+        <h1>Minecraft</h1>
+        <h3>Sandbox de supervivencia, aventura. Un solo jugador + multijugador</h3>
+      </div>
+
+      <div class="item">
+        <img src="https://www.minecraft.net/content/dam/minecraftnet/games/dungeons/key-art/Homepage_Discover-our-games_MC-Dungeons-KeyArt_864x864.jpg" alt="Imagen 2">
+        <h1>Minecraft Dungeons</h1>
+        <h3>Exploración de mazmorras, RPG de acción. Un solo jugador + multijugador</h3>
+      </div>
+
+      <div class="item">
+        <img src="https://www.minecraft.net/content/dam/minecraftnet/games/badger/key-art/Homepage_Discover-our-games_MC-Legends-KeyArt_864x864.jpg" alt="Imagen 3">
+        <h1>Minecraft Legends</h1>
+        <h3>RPG de acción, estrategia. Un solo jugador + multijugador</h3>
+      </div>
+
+      <div class="item">
+        <img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/logos/Homepage_Discover-our-games_MC-Education-KeyArt_864x864.jpg" alt="Imagen 4">
+        <h1>Minecraft Education</h1>
+        <h3>Educación, sandbox de supervivencia, aventura. Un solo jugador + multijugador</h3>
+      </div>
+    </div>
+
+    <div class="Contenido4">
+      <section id="Noticias">
+        <div class="text">
+          <h1>Tráileres de la experiencia del juego</h1>
+          <video width="500" controls autoplay loop muted>
+            <source src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/videos/Homepage_Gameplay-Trailer_MC-OV_1080x720.webm" type="video/webm">
+            Tu navegador no soporta este video.
+          </video>
+        </div>
+      </section>
+    </div>
+
+    <div class="Contenido5">
+      <section id="Soporte">
+        <div class="text">
+          <h1>Popular Articles</h1>
+          <h3>Set Up Microsoft Family Groups for Parental Controls in Minecraft: Bedrock Edition</h3>
+          <h3>Manually Update Minecraft on Windows</h3>
+          <h3>Manually Update Minecraft on Mobile Devices</h3>
+          <h3>Manually Update Minecraft on Consoles</h3>
+          <h3>View all articles ></h3>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+            <p>&copy; 2025 Programacion Web I Grupo C. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
